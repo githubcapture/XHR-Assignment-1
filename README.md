@@ -1,4 +1,3 @@
-<img width="1341" height="868" alt="image" src="https://github.com/user-attachments/assets/c4b26182-d192-4731-ab77-99321c5f8118" /># XHR-Assignment-1
 # Assignments1
 ## AAE5303 Environment Setup Report
 
